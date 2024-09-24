@@ -1,7 +1,7 @@
-# Plataforma (appname): Reciclaje, Recompensas y Comunidad Sostenible
+# Plataforma (EcoConnect): Reciclaje, Recompensas y Comunidad Sostenible
 
 ## Visión general
-(appname) es una plataforma integral que combina reciclaje, educación ambiental, recompensas y acción comunitaria para fomentar un estilo de vida más sostenible.
+(EcoConnect) es una plataforma integral que combina reciclaje, educación ambiental, recompensas y acción comunitaria para fomentar un estilo de vida más sostenible.
 
 ## Características principales
 
