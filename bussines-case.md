@@ -1,47 +1,64 @@
-# Plataforma (EcoConnect): Reciclaje, Recompensas y Comunidad Sostenible
+# Caso de Negocio: EcoConnect
 
-## Visión general
-(EcoConnect) es una plataforma integral que combina reciclaje, educación ambiental, recompensas y acción comunitaria para fomentar un estilo de vida más sostenible.
+## 1. Resumen Ejecutivo
+EcoConnect es una plataforma integral que combina reciclaje, educación ambiental, recompensas y acción comunitaria para fomentar un estilo de vida más sostenible. La plataforma busca aumentar las tasas de reciclaje, educar a la población sobre prácticas sostenibles y crear un impacto positivo en el medio ambiente.
 
-## Características principales
+## 2. Justificación del Proyecto
+- **Problema**: Bajas tasas de reciclaje y falta de incentivos para adoptar prácticas sostenibles.
+- **Solución**: Una plataforma que gamifica el reciclaje, educa a los usuarios y proporciona recompensas tangibles por acciones sostenibles.
+- **Beneficios**: Aumento en las tasas de reciclaje, reducción de residuos en vertederos, y creación de comunidades más conscientes del medio ambiente.
 
-1. **Sistema de seguimiento de reciclaje**
-   - Los empleados pueden registrar los materiales reciclados por tipo y peso.
-   - Integración con básculas inteligentes para un pesaje preciso.
+## 3. Análisis de Mercado
+- **Tamaño del mercado**: El mercado global de gestión de residuos superó USD 1,14 billones en 2023 y se prevé que se expanda en CAGR de 2,3% de 2024 a 2032.
+- **Competencia**: Existen aplicaciones de reciclaje, pero pocas ofrecen un enfoque integral con gamificación y recompensas.
+- **Tendencias**: Aumento de la conciencia ambiental, políticas gubernamentales que fomentan el reciclaje, y creciente demanda de soluciones sostenibles.
 
-2. **Educación ambiental interactiva**
-   - Guía detallada sobre qué materiales son reciclables y cómo reciclarlos correctamente.
+## 4. Descripción del Producto
+### Características Principales
+1. Sistema de seguimiento de reciclaje
+2. Educación ambiental interactiva
+3. Sistema de recompensas gamificado
+4. Mapa interactivo de puntos de reciclaje
+5. Dashboard de impacto
+6. Análisis de datos y reportes
 
-3. **Sistema de recompensas gamificado**
-   - Los usuarios ganan puntos (eco-points) por cada kilo de material reciclado.
-   - Niveles de "eco-héroe" con insignias y logros desbloqueables.
-   - Recompensas tangibles (como ropa para niños en situación de pobreza) por alcanzar ciertos hitos.
-   - Bonos de incentivo para grandes contribuyentes (50+ kilos).
-   - Posibilidad de canjear eco-points por descuentos en tiendas locales o productos sostenibles.
-   - Tasas preferenciales dependiendo del tipo de rol del reciclador.
+### Usuarios del Sistema
+- Recicladores vulnerables y no vulnerables (pequeña escala)
+- Empleados de centro de acopio (mediana escala)
+- Empresas recicladoras (gran escala)
 
-4. **Mapa interactivo de puntos de reciclaje**
-   - Localización de puntos de reciclaje cercanos usando geolocalización.
-   - Información en tiempo real sobre la capacidad y tipos de materiales aceptados en cada punto.
-   - Posibilidad de programar recogidas a domicilio para grandes cantidades.
+## 5. Modelo de Negocio
+- **Ingresos**:
+  - Comisiones por transacciones de recompensas
+  - Venta de datos agregados a empresas y gobiernos locales
+  - Publicidad de productos sostenibles en la plataforma
+  - Partnerships con empresas para programas de responsabilidad social corporativa
+- **Costos**:
+  - Desarrollo y mantenimiento de la plataforma
+  - Servidores y infraestructura
+  - Marketing y adquisición de usuarios
+  - Soporte al cliente
 
-5. **Dashboard de impacto**
-   - Visualización del impacto individual y colectivo en términos de CO2 evitado, árboles salvados, etc.
+## 6. Análisis de Riesgos
+- **Riesgo**: Baja adopción por parte de los usuarios
+  **Mitigación**: Estrategia de marketing enfocada y partnerships con gobiernos locales
+- **Riesgo**: Problemas técnicos en la plataforma
+  **Mitigación**: Pruebas exhaustivas y soporte técnico robusto
+- **Riesgo**: Cambios en las regulaciones de reciclaje
+  **Mitigación**: Monitoreo constante de políticas y adaptabilidad de la plataforma
 
-6. **Análisis de datos y reportes**
-    - Generación de informes detallados sobre patrones de reciclaje para autoridades locales.
+## 6. Métricas de Éxito
+- Número de usuarios activos mensuales
+- Cantidad de material reciclado a través de la plataforma
+- Tasa de retención de usuarios
+- Ingresos generados
+- Satisfacción del usuario (NPS)
 
-7. **Usuarios del sistema**
-    - Recicladores vulnerables y no vulnerables (pequeña).
-    - Empleados de centro de acopio (mediana).
-    - Empresas recicladoras (grande).
-
-## Tecnologías propuestas
-
+## 7. Tecnologías Propuestas
 - Backend: Python con FastAPI
-- Frontend: Vue.js con flowbite-vue para una interfaz de usuario atractiva y responsiva
-- Base de datos: supabase.io para una base de datos escalable y en tiempo real
-- Autenticación: JWT con refresh tokens para una experiencia de usuario segura y fluida
+- Frontend: Vue.js con flowbite-vue
+- Base de datos: supabase.io
+- Autenticación: JWT con refresh tokens
 
-Esta plataforma no solo abordaría el reciclaje, sino que crearía un ecosistema completo para fomentar   un estilo de vida más sostenible
-
+## 8. Conclusión y Recomendación
+EcoConnect presenta una oportunidad única para hacer un impacto significativo en el medio ambiente mientras se crea un negocio sostenible. Recomendamos proceder con el desarrollo y lanzamiento de la plataforma, comenzando con una ciudad piloto para validar el concepto antes de una expansión más amplia.
