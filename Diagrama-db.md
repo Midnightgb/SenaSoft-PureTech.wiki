@@ -1,1 +1,1 @@
-![ER(https://raw.githubusercontent.com/Midnightgb/SenaSoft-PureTech/feature/docs/db/db_mer_v3.png)
+![ER](https://raw.githubusercontent.com/Midnightgb/SenaSoft-PureTech/feature/docs/db/db_mer_v3.png)
