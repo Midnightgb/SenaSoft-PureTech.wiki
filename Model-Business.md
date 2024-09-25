@@ -32,4 +32,3 @@ Publicidad y patrocinios:
 
 Empresas sostenibles pueden patrocinar las recompensas de los recicladores o pagar por publicidad en la plataforma para promover sus productos ecológicos a cambio de eco-points.
 
-Si te interesa... Da clic para conocer el documento 
