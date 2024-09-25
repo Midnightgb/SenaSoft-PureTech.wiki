@@ -47,18 +47,18 @@ EcoConnect es una plataforma integral que combina reciclaje, educación ambienta
 - **Riesgo**: Cambios en las regulaciones de reciclaje
   **Mitigación**: Monitoreo constante de políticas y adaptabilidad de la plataforma
 
-## 6. Métricas de Éxito
+## 7. Métricas de Éxito
 - Número de usuarios activos mensuales
 - Cantidad de material reciclado a través de la plataforma
 - Tasa de retención de usuarios
 - Ingresos generados
 - Satisfacción del usuario (NPS)
 
-## 7. Tecnologías Propuestas
+## 8. Tecnologías Propuestas
 - Backend: Python con FastAPI
 - Frontend: Vue.js con flowbite-vue
 - Base de datos: supabase.io
 - Autenticación: JWT con refresh tokens
 
-## 8. Conclusión y Recomendación
+## 9. Conclusión 
 EcoConnect presenta una oportunidad única para hacer un impacto significativo en el medio ambiente mientras se crea un negocio sostenible. Recomendamos proceder con el desarrollo y lanzamiento de la plataforma, comenzando con una ciudad piloto para validar el concepto antes de una expansión más amplia.
