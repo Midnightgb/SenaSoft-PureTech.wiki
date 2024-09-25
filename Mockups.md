@@ -1,2 +1,2 @@
-https://www.figma.com/design/yDdjjloQ1mV7ib9pfIiRnW/Untitled?node-id=0-1&node-type=canvas&t=zh2cxYTOVFIQquFz-0
-https://miro.com/welcomeonboard/cTZnVXo3aERDYldadlZYMmRlWGpsRzZuckl3SHdaTWxZTk90dDB0TWtzWnZweEtKSGpnSzB2Z1oyN2txS1M0anwzNDU4NzY0NTkwODE3NDMyNjcyfDI=?share_link_id=764747714143
+[Mockups General](https://www.figma.com/design/yDdjjloQ1mV7ib9pfIiRnW/Untitled?node-id=0-1&node-type=canvas&t=zh2cxYTOVFIQquFz-0)
+[Mockup Landing Page](https://miro.com/welcomeonboard/cTZnVXo3aERDYldadlZYMmRlWGpsRzZuckl3SHdaTWxZTk90dDB0TWtzWnZweEtKSGpnSzB2Z1oyN2txS1M0anwzNDU4NzY0NTkwODE3NDMyNjcyfDI=?share_link_id=764747714143)
