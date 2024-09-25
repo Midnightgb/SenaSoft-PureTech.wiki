@@ -1,6 +1,6 @@
 # Caso de Negocio: EcoConnect
 
-## 1. Resumen Ejecutivo
+## 1. Resumen 
 EcoConnect es una plataforma integral que combina reciclaje, educación ambiental, recompensas y acción comunitaria para fomentar un estilo de vida más sostenible. La plataforma busca aumentar las tasas de reciclaje, educar a la población sobre prácticas sostenibles y crear un impacto positivo en el medio ambiente.
 
 ## 2. Justificación del Proyecto
